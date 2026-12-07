@@ -1,6 +1,6 @@
 <svg width="1280" height="360" viewBox="0 0 1280 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="oTitle oDesc">
-  <title id="oTitle">Áreas de atuação</title>
-  <desc id="oDesc">Diagrama orbital conectando Estatística, dados, programação e Economia em torno de um núcleo analítico.</desc>
+  <title id="oTitle">Áreas de interesse</title>
+  <desc id="oDesc">Diagrama orbital conectando Economia, Estatística, dados e finanças em torno de um núcleo analítico.</desc>
   <defs>
     <linearGradient id="oBg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#070C18"/><stop offset="0.55" stop-color="#10162A"/><stop offset="1" stop-color="#090F1E"/>
@@ -33,14 +33,14 @@
 
   <!-- left text block -->
   <g font-family="Segoe UI, Inter, Arial, sans-serif">
-    <text x="88" y="96" fill="#F4C95D" font-size="12" font-weight="700" letter-spacing="3">ÁREAS DE ATUAÇÃO</text>
-    <text x="88" y="140" fill="#F8FAFC" font-size="27" font-weight="700">Onde a Estatística</text>
-    <text x="88" y="174" fill="#F8FAFC" font-size="27" font-weight="700">encontra os dados</text>
+    <text x="88" y="96" fill="#F4C95D" font-size="12" font-weight="700" letter-spacing="3">ÁREAS DE INTERESSE</text>
+    <text x="88" y="140" fill="#F8FAFC" font-size="27" font-weight="700">Onde Economia e</text>
+    <text x="88" y="174" fill="#F8FAFC" font-size="27" font-weight="700">Estatística se encontram</text>
     <path d="M88 196H300" stroke="#54D6D0" stroke-width="2"/>
     <circle cx="88" cy="196" r="4" fill="#54D6D0" filter="url(#oGlow)"/>
-    <text x="88" y="228" fill="#9EABC4" font-size="14">Conecto Estatística, análise de dados,</text>
-    <text x="88" y="250" fill="#9EABC4" font-size="14">programação e BI para transformar</text>
-    <text x="88" y="272" fill="#9EABC4" font-size="14">dados em interpretação e decisão.</text>
+    <text x="88" y="228" fill="#9EABC4" font-size="14">Busco aplicar métodos estatísticos,</text>
+    <text x="88" y="250" fill="#9EABC4" font-size="14">análise de dados e programação à</text>
+    <text x="88" y="272" fill="#9EABC4" font-size="14">Economia e às decisões financeiras.</text>
   </g>
 
   <!-- orbital diagram -->
@@ -82,12 +82,12 @@
     <g>
       <circle cx="0" cy="88" r="19" fill="#0F1A30" stroke="#2DD4BF" stroke-width="1.4"/>
       <circle cx="0" cy="88" r="4" fill="#2DD4BF"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
-      <text x="0" y="116" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Programação</text>
+      <text x="0" y="116" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Economia</text>
     </g>
     <g>
       <circle cx="-88" cy="0" r="19" fill="#0F1A30" stroke="#8B5CF6" stroke-width="1.4"/>
       <circle cx="-88" cy="0" r="4" fill="#8B5CF6"><animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></circle>
-      <text x="-88" y="32" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Análises</text>
+      <text x="-88" y="32" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Finanças</text>
     </g>
 
     <!-- core -->

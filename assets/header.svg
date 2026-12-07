@@ -1,6 +1,6 @@
 <svg width="1280" height="400" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hTitle hDesc">
-  <title id="hTitle">Kayky Silva — Estatística, Dados, Programação e Economia</title>
-  <desc id="hDesc">Cabeçalho com identidade visual inspirada em uma interface premium, apresentando o nome, as áreas de atuação e a formação.</desc>
+  <title id="hTitle">Kayky Silva — Economia, Estatística, Dados e Finanças</title>
+  <desc id="hDesc">Cabeçalho de Kayky Silva: graduação em Ciências Econômicas na Estácio em andamento, formação em Estatística e Ciência de Dados na UFOP com matrícula trancada e interesse no setor financeiro.</desc>
   <defs>
     <linearGradient id="hBg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
       <stop stop-color="#05060F"/>
@@ -104,7 +104,7 @@
         font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="1.4">KAYKY SILVA</text>
 
   <text x="640" y="242" text-anchor="middle" fill="#C4B5FD"
-        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2.4">ESTATÍSTICA • DADOS • PROGRAMAÇÃO • ECONOMIA</text>
+        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2.4">ECONOMIA • ESTATÍSTICA • DADOS • FINANÇAS</text>
 
   <g>
     <path d="M400 262H620" stroke="url(#hAccent)" stroke-width="1.4"/>
@@ -115,7 +115,7 @@
   </g>
 
   <text x="640" y="292" text-anchor="middle" fill="#94A3B8"
-        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5">Bacharelado em Estatística e Ciência de Dados • Universidade Federal de Ouro Preto</text>
+        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5">Ciências Econômicas • Estácio (em curso) | Estatística e Ciência de Dados • UFOP (trancado)</text>
 
   <!-- floating particles -->
   <g fill="#E9D5FF">

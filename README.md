@@ -1,6 +1,6 @@
 <!-- ====================== HEADER ====================== -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Kayky Silva — Estatística, Dados, Programação e Economia">
+  <img src="./assets/header.svg" width="100%" alt="Kayky Silva — Economia, Estatística, Dados e Finanças">
 </p>
 
 <p align="center">
@@ -19,14 +19,16 @@
 <!-- ====================== SOBRE MIM ====================== -->
 ## Sobre mim
 
-Sou estudante de **Bacharelado em Estatística e Ciência de Dados na Universidade Federal de Ouro Preto (UFOP)**, com interesse na interseção entre **Estatística, análise de dados, programação e Economia**.
+Curso **Bacharelado em Ciências Econômicas na Estácio (EAD)** e concluí quatro semestres do **Bacharelado em Estatística e Ciência de Dados na Universidade Federal de Ouro Preto (UFOP)**, cuja matrícula está atualmente trancada.
+
+Meu objetivo profissional é construir uma carreira no **setor bancário**, com interesse em **análise financeira, gestão de riscos, investimentos e análise de dados**, aplicando conhecimentos de Economia, Estatística e programação a problemas econômicos e financeiros.
 
 Tenho conhecimentos em **R, Python e SQL**, utilizo **Excel em nível avançado** e possuo conhecimentos básicos em **SPSS** e **Minitab**, adquiridos ao longo da graduação. Atualmente, estou ampliando meus conhecimentos em **C++** e iniciando meus estudos em **AWS** e computação em nuvem.
 
 Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relatórios e análises reproduzíveis.
 
 <p align="center">
-  <img src="./assets/orbit.svg" width="100%" alt="Áreas de atuação: Estatística, dados, programação e Economia">
+  <img src="./assets/orbit.svg" width="100%" alt="Áreas de interesse: Economia, Estatística, dados e finanças">
 </p>
 
 <p align="center">
@@ -84,7 +86,10 @@ Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relat
 <tr>
 <td width="50%" valign="top">
 
-### Estatística e dados
+### Estatística e Ciência de Dados
+
+**Universidade Federal de Ouro Preto (UFOP)**  
+Bacharelado iniciado em 2024 · quatro semestres concluídos · matrícula trancada
 
 - Estatística descritiva e probabilidade
 - Inferência e testes estatísticos
@@ -96,21 +101,37 @@ Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relat
 </td>
 <td width="50%" valign="top">
 
-### Economia
+### Ciências Econômicas
 
-- Interesse acadêmico em Economia
-- Microeconomia
-- Macroeconomia
-- Aplicações quantitativas a dados econômicos
-- Interesse em modelagem e indicadores
+**Estácio**  
+Bacharelado (EAD) · em andamento desde novembro de 2026
+
+- Microeconomia e Macroeconomia
+- Interesse em análise de indicadores econômicos
+- Interesse em aplicações quantitativas à Economia e às finanças
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/analytics.svg" width="100%" alt="Análise e visualização de dados">
+  <img src="./assets/analytics.svg" width="100%" alt="Ilustração de análise de dados econômicos e financeiros">
 </p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="94%" alt="">
+</p>
+
+<!-- ====================== OBJETIVOS PROFISSIONAIS ====================== -->
+## Objetivos profissionais
+
+Busco oportunidades de **estágio e posições iniciais no setor bancário e financeiro**, especialmente em atividades analíticas. Tenho interesse em desenvolver minha formação nas seguintes áreas:
+
+- **Gestão de riscos:** análise de risco de crédito e de mercado.
+- **Análise financeira:** indicadores, demonstrações financeiras e avaliação de desempenho.
+- **Investimentos:** mercados financeiros e análise de ativos.
+- **Economia e dados:** indicadores econômicos, métodos estatísticos e análise quantitativa.
+- **Desenvolvimento profissional:** CPA (ANBIMA) como meta de certificação, ainda não obtida.
 
 <p align="center">
   <img src="./assets/divider.svg" width="94%" alt="">
@@ -120,7 +141,7 @@ Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relat
 ## Em foco no momento
 
 <p align="center">
-  <img src="./assets/focus-panel.svg" width="100%" alt="Em foco no momento: Python, SQL, C++, AWS e desenvolvimento de projetos">
+  <img src="./assets/focus-panel.svg" width="100%" alt="Em foco no momento: graduação em Economia, carreira bancária, gestão de riscos, finanças e dados">
 </p>
 
 <p align="center">
@@ -129,7 +150,7 @@ Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relat
 
 <!-- ====================== RODAPÉ ====================== -->
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Estatística • Dados • Programação • Análises">
+  <img src="./assets/footer.svg" width="100%" alt="Economia • Estatística • Dados • Finanças">
 </p>
 
 <p align="center">

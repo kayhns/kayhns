@@ -1,6 +1,6 @@
 <svg width="1280" height="280" viewBox="0 0 1280 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fTitle fDesc">
   <title id="fTitle">Em foco no momento</title>
-  <desc id="fDesc">Painel com as tecnologias e áreas atualmente em estudo: Python, SQL, C++, AWS e desenvolvimento de projetos.</desc>
+  <desc id="fDesc">Painel com a graduação em Economia, os objetivos de carreira no setor bancário e as áreas de interesse: gestão de riscos, finanças e análise de dados. A CPA (ANBIMA) é uma meta de certificação, não uma credencial obtida.</desc>
   <defs>
     <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#070C18"/><stop offset="0.55" stop-color="#10162A"/><stop offset="1" stop-color="#090F1E"/>
@@ -30,7 +30,7 @@
 
   <g font-family="Segoe UI, Inter, Arial, sans-serif">
     <text x="88" y="86" fill="#F4C95D" font-size="12" font-weight="700" letter-spacing="3">EM FOCO NO MOMENTO</text>
-    <text x="88" y="116" fill="#F8FAFC" font-size="24" font-weight="700">Aprendizado e desenvolvimento em andamento</text>
+    <text x="88" y="116" fill="#F8FAFC" font-size="24" font-weight="700">Formação e objetivos no setor bancário</text>
     <path d="M88 138H1192" stroke="#3A465F"/>
     <path d="M88 138H300" stroke="#54D6D0" stroke-width="2"/>
     <circle cx="88" cy="138" r="4" fill="#54D6D0" filter="url(#fGlow)"/>
@@ -41,36 +41,36 @@
       <rect x="82" y="160" width="196" height="60" rx="10" fill="#0B1224" stroke="#34425F"/>
       <rect x="82" y="160" width="196" height="3" rx="1.5" fill="url(#fTile)"/>
       <circle cx="112" cy="190" r="12" fill="#0F1A30" stroke="#54D6D0"/><circle cx="112" cy="190" r="3" fill="#54D6D0"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></circle>
-      <text x="136" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Python</text>
-      <text x="136" y="205" fill="#9EABC4" font-size="11">análise e programação</text>
+      <text x="136" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Economia</text>
+      <text x="136" y="205" fill="#9EABC4" font-size="11">graduação em curso</text>
     </g>
     <g>
       <rect x="312" y="160" width="196" height="60" rx="10" fill="#0B1224" stroke="#34425F"/>
       <rect x="312" y="160" width="196" height="3" rx="1.5" fill="url(#fTile)"/>
       <circle cx="342" cy="190" r="12" fill="#0F1A30" stroke="#54D6D0"/><circle cx="342" cy="190" r="3" fill="#54D6D0"><animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/></circle>
-      <text x="366" y="186" fill="#F8FAFC" font-size="15" font-weight="700">SQL</text>
-      <text x="366" y="205" fill="#9EABC4" font-size="11">bancos de dados</text>
+      <text x="366" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Setor bancário</text>
+      <text x="366" y="205" fill="#9EABC4" font-size="11">meta: CPA (ANBIMA)</text>
     </g>
     <g>
       <rect x="542" y="160" width="196" height="60" rx="10" fill="#0B1224" stroke="#34425F"/>
       <rect x="542" y="160" width="196" height="3" rx="1.5" fill="url(#fTile)"/>
       <circle cx="572" cy="190" r="12" fill="#0F1A30" stroke="#54D6D0"/><circle cx="572" cy="190" r="3" fill="#54D6D0"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
-      <text x="596" y="186" fill="#F8FAFC" font-size="15" font-weight="700">C++</text>
-      <text x="596" y="205" fill="#9EABC4" font-size="11">fundamentos de código</text>
+      <text x="596" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Gestão de riscos</text>
+      <text x="596" y="205" fill="#9EABC4" font-size="11">área de interesse</text>
     </g>
     <g>
       <rect x="772" y="160" width="196" height="60" rx="10" fill="#0B1224" stroke="#34425F"/>
       <rect x="772" y="160" width="196" height="3" rx="1.5" fill="url(#fTile)"/>
       <circle cx="802" cy="190" r="12" fill="#0F1A30" stroke="#54D6D0"/><circle cx="802" cy="190" r="3" fill="#54D6D0"><animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></circle>
-      <text x="826" y="186" fill="#F8FAFC" font-size="15" font-weight="700">AWS</text>
-      <text x="826" y="205" fill="#9EABC4" font-size="11">cloud computing</text>
+      <text x="826" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Finanças</text>
+      <text x="826" y="205" fill="#9EABC4" font-size="11">análise e investimentos</text>
     </g>
     <g>
       <rect x="1002" y="160" width="196" height="60" rx="10" fill="#0B1224" stroke="#34425F"/>
       <rect x="1002" y="160" width="196" height="3" rx="1.5" fill="url(#fTile)"/>
       <circle cx="1032" cy="190" r="12" fill="#0F1A30" stroke="#54D6D0"/><circle cx="1032" cy="190" r="3" fill="#54D6D0"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/></circle>
-      <text x="1056" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Projetos</text>
-      <text x="1056" y="205" fill="#9EABC4" font-size="11">análise e automação</text>
+      <text x="1056" y="186" fill="#F8FAFC" font-size="15" font-weight="700">Dados</text>
+      <text x="1056" y="205" fill="#9EABC4" font-size="11">R, Python e SQL</text>
     </g>
   </g>
 
