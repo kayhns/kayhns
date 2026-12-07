@@ -19,7 +19,7 @@
 <!-- ====================== SOBRE MIM ====================== -->
 ## Sobre mim
 
-Curso **Bacharelado em Ciências Econômicas na Estácio (EAD)** e concluí quatro semestres do **Bacharelado em Estatística e Ciência de Dados na Universidade Federal de Ouro Preto (UFOP)**, cuja matrícula está atualmente trancada.
+Minha trajetória acadêmica inclui **Ciências Econômicas na Estácio** e **Estatística e Ciência de Dados na Universidade Federal de Ouro Preto (UFOP)**.
 
 Meu objetivo profissional é construir uma carreira no **setor bancário**, com interesse em **análise financeira, gestão de riscos, investimentos e análise de dados**, aplicando conhecimentos de Economia, Estatística e programação a problemas econômicos e financeiros.
 
@@ -89,7 +89,7 @@ Também utilizo **Quarto, Markdown e LaTeX** para documentação técnica, relat
 ### Estatística e Ciência de Dados
 
 **Universidade Federal de Ouro Preto (UFOP)**  
-Bacharelado iniciado em 2024 · quatro semestres concluídos · matrícula trancada
+Bacharelado
 
 - Estatística descritiva e probabilidade
 - Inferência e testes estatísticos
@@ -104,7 +104,7 @@ Bacharelado iniciado em 2024 · quatro semestres concluídos · matrícula tranc
 ### Ciências Econômicas
 
 **Estácio**  
-Bacharelado (EAD) · em andamento desde novembro de 2026
+Bacharelado
 
 - Microeconomia e Macroeconomia
 - Interesse em análise de indicadores econômicos
