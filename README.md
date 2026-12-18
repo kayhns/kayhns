@@ -157,7 +157,7 @@ Busco oportunidades de **estágio e posições iniciais no setor bancário e fin
   <a href="https://www.linkedin.com/in/kayky-neiva/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar no LinkedIn">
   </a>
-  <a href="mailto:kaykyhns@outlook.com">
+  <a href="mailto:kayhns@icloud.com">
     <img src="https://img.shields.io/badge/E--mail-Enviar%20mensagem-8B5CF6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Enviar e-mail">
   </a>
 </p>
